@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Carta | treverte Café &amp; Vino Gourmet · Bogotá</title>
+  <meta name="description" content="Consulta la carta completa de treverte: café de especialidad, latte artesanal, vinos seleccionados y tabla de fiambres españoles para disfrutar o pedir a domicilio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <!-- =======================================================================
+       [2] DATOS ESTRUCTURADOS PARA GOOGLE (SCHEMA.ORG JSON-LD)
+       IMPORTANTE: Mantener sincronizado con los datos visibles en Contacto.
+       ======================================================================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "treverte",
+    "description": "Café de especialidad y pequeño salón de vinos gourmet en el Edificio Bacatá, Local 10, Bogotá. Latte artesanal, tabla de fiambres españoles y música en vivo los viernes.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle 19 #5-30, Edificio Bacatá, Local 10",
+      "addressLocality": "Bogotá",
+      "addressCountry": "CO"
+    },
+    "telephone": "+573002000500",
+    "email": "natasofvives@gmail.com",
+    "servesCuisine": ["Café de especialidad", "Vinos", "Tapas españolas"],
+    "sameAs": [
+      "https://www.instagram.com/trevertecafe/",
+      "https://www.google.com/maps/place/Treverete+Cafe+%26+Vino+gourmet/"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday", "PublicHolidays"],
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- =======================================================================
+       [3] HEADER Y MENÚ DE PESTAÑAS (PÁGINAS SEPARADAS)
+       CÓMO EDITAR: Si agregas una página nueva, añade un enlace <a> dentro de <nav>.
+       ======================================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="treverte - Inicio">
+        <span class="brand-name">treverte</span>
+        <span class="brand-sub">Café &amp; Vino Gourmet · Bogotá</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="carta.html" aria-current="page">La Carta</a>
+        <a href="musica.html">Música en vivo</a>
+        <a href="opiniones.html">Opiniones</a>
+        <a href="como-llegar.html">Cómo llegar</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow eyebrow--light">La Carta Completa</span>
+        <h1>Lo que sale de nuestra barra y cocina</h1>
+        <p>En mesa preferimos conversar lo que tenemos del día sin entregarte un menú impreso. Aquí reproducimos nuestra carta completa de domicilios para que sepas qué ofrecemos antes de entrar.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- NOTA SOBRE LA CARTA SECRETA -->
+        <div class="notice-box">
+          <strong>¿Por qué no ves cartas en las mesas?</strong>
+          <p style="color: var(--color-muted); margin-top: 0.35rem;">En el salón nos gusta recomendarte directamente según la hora del día y el grano o etiqueta disponible. Si vienes a la mesa, pregúntale con confianza a nuestro equipo; si pides para llevar o domicilio, esta es nuestra selección base.</p>
+        </div>
+
+        <!-- ===================================================================
+             [SECCIÓN EDITABLE] CATEGORÍAS E ÍTEMS DE LA CARTA
+             CÓMO EDITAR:
+             1. Para cambiar un nombre o descripción, edita <div class="menu-item-title">
+                y <p class="menu-item-desc">.
+             2. Para actualizar precios, cambia el texto dentro de <span class="menu-item-price">.
+             3. Para agregar un producto, duplica un bloque <li class="menu-item">...</li>.
+             =================================================================== -->
+        <!-- TODO [PENDIENTE CLIENTE]: Confirmar precios exactos y productos adicionales de la carta impresa de domicilios -->
+        <div class="grid-2">
+          <!-- CATEGORÍA 1: CAFÉ DE ESPECIALIDAD -->
+          <article class="menu-category">
+            <div class="menu-category-header">
+              <h2>Café de Especialidad</h2>
+              <span style="font-size: 0.85rem; color: var(--color-muted);">Espresso real</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div>
+                  <div class="menu-item-title">Latte Treverte (Insignia)</div>
+                  <p class="menu-item-desc">Espresso real, leche texturizada sedosa y proporción perfecta. La bebida por la que todos vuelven.</p>
+                </div>
+                <span class="menu-item-price">Consultar</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <div class="menu-item-title">Espresso / Espresso Doble</div>
+                  <p class="menu-item-desc">Extracción limpia con carácter, cuerpo medio-alto y notas dulces naturales.</p>
+                </div>
+                <span class="menu-item-price">Consultar</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <div class="menu-item-title">Americano</div>
+                  <p class="menu-item-desc">Base de espresso prolongado en agua caliente a temperatura controlada.</p>
+                </div>
+                <span class="menu-item-price">Consultar</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <div class="menu-item-title">Capuccino / Flat White</div>
+                  <p class="menu-item-desc">Balance intenso entre crema de espresso y microespuma de leche fresca.</p>
+                </div>
+                <span class="menu-item-price">Consultar</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- CATEGORÍA 2: TAPAS Y SALÓN DE VINOS -->
+          <article class="menu-category">
+            <div class="menu-category-header">
+              <h2>Tapas &amp; Vinos</h2>
+              <span style="font-size: 0.85rem; color: var(--color-muted);">Para compartir</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div>
+                  <div class="menu-item-title">La Tapa Firma (Tabla de Fiambres Españoles)</div>
+                  <p class="menu-item-desc">Selección curada de fiambres españoles pensada para 2 personas (o 3 si comen liviano). Ideal para acompañar vino.</p>
+                </div>
+                <span class="menu-item-price">Consultar</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <div class="menu-item-title">Copa de Vino Seleccionado</div>
+                  <p class="menu-item-desc">Etiquetas tintas y blancas escogidas para maridar con nuestras tablas. Pregunta por la selección de la semana.</p>
+                </div>
+                <span class="menu-item-price">Consultar</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <div class="menu-item-title">Botella de Vino en Salón</div>
+                  <p class="menu-item-desc">Ideal para las tardes de viernes con música en vivo o reuniones tranquilas en el local.</p>
+                </div>
+                <span class="menu-item-price">Consultar</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <div class="menu-item-title">Acompañamientos de Panadería / Sal</div>
+                  <p class="menu-item-desc">Opciones frescas del día para acompañar tu café de la mañana o media tarde.</p>
+                </div>
+                <span class="menu-item-price">Consultar</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div style="margin-top: 2.5rem; text-align: center;">
+          <a href="https://wa.me/573002000500?text=Hola%20Treverte%2C%20me%20gustar%C3%ADa%20recibir%20la%20carta%20de%20domicilios%20con%20precios%20de%20hoy" target="_blank" rel="noopener" class="btn btn--primary">
+            Pedir carta con precios y hacer pedido por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       [FOOTER] PIE DE PÁGINA Y CONFIGURACIÓN CENTRALIZADA DE CONTACTO
+       CÓMO EDITAR: Actualiza aquí dirección, horarios, WhatsApp o Instagram.
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">treverte</div>
+          <p>Café de especialidad y salón de vinos en el corazón del centro de Bogotá. Espresso real, tapas españolas y música en vivo los viernes.</p>
+        </div>
+
+        <div>
+          <div class="footer-title">Secciones</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="carta.html">La Carta</a></li>
+            <li><a href="musica.html">Música en vivo</a></li>
+            <li><a href="opiniones.html">Opiniones</a></li>
+            <li><a href="como-llegar.html">Cómo llegar</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Visítanos</div>
+          <ul class="footer-links">
+            <li>Calle 19 #5-30 · Edificio Bacatá, Local 10</li>
+            <li>Bogotá, Colombia</li>
+            <li>Lun–Vie: 8:00 a. m. – 7:00 p. m.</li>
+            <li>Sáb: 9:00 a. m. – 7:00 p. m.</li>
+            <li>Dom y festivos: 10:00 a. m. – 5:00 p. m.</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Contacto Directo</div>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/573002000500?text=Hola%20Treverte%2C%20quiero%20hacer%20una%20consulta%20o%20pedido" target="_blank" rel="noopener">WhatsApp: +57 300 200 0500</a></li>
+            <li><a href="tel:+573002000500">Tel: 300 200 0500</a></li>
+            <li><a href="mailto:natasofvives@gmail.com">natasofvives@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/trevertecafe/" target="_blank" rel="noopener">Instagram: @trevertecafe</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 treverte · Café &amp; Vino Gourmet. Todos los derechos reservados.</span>
+        <span>Edificio Bacatá, Local 10 · Bogotá</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>

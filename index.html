@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- =======================================================================
+       ÍNDICE DE NAVEGACIÓN DEL ARCHIVO (index.html)
+       [0] Metadatos SEO y Open Graph
+       [1] Hojas de estilo y Google Fonts
+       [2] Datos estructurados Schema.org (JSON-LD)
+       [3] Header y menú por pestañas
+       [4] Hero principal (Foto 1 en assets/foto1.jpg)
+       [5] Propuesta de valor y qué esperar (La experiencia Treverte)
+       [6] Servicios principales con fotografía a campo completo (Fotos 2, 3 y 4)
+       [7] Acceso rápido a La Carta y Cómo Llegar
+       [FOOTER] Pie de página centralizado
+       ======================================================================= -->
+
+  <!-- [0] METADATOS SEO Y OPEN GRAPH -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>treverte | Café de Especialidad y Salón de Vinos en Bogotá</title>
+  <meta name="description" content="Café real, latte artesanal, tapas españolas y música en vivo los viernes en el Edificio Bacatá, Local 10, Bogotá. Visítanos o pide por WhatsApp." />
+  <meta property="og:title" content="treverte | Café &amp; Vino Gourmet en Bogotá" />
+  <meta property="og:description" content="Un refugio de espresso bien texturizado de día y salón de vinos con música en vivo los viernes desde las 6:30 p. m." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:image" content="assets/foto1.jpg" />
+
+  <!-- [1] TIPOGRAFÍA Y TOKENS CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+
+  <!-- =======================================================================
+       [2] DATOS ESTRUCTURADOS PARA GOOGLE (SCHEMA.ORG JSON-LD)
+       IMPORTANTE: Mantener sincronizado con los datos visibles en Contacto.
+       ======================================================================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "treverte",
+    "description": "Café de especialidad y pequeño salón de vinos gourmet en el Edificio Bacatá, Local 10, Bogotá. Latte artesanal, tabla de fiambres españoles y música en vivo los viernes.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle 19 #5-30, Edificio Bacatá, Local 10",
+      "addressLocality": "Bogotá",
+      "addressCountry": "CO"
+    },
+    "telephone": "+573002000500",
+    "email": "natasofvives@gmail.com",
+    "servesCuisine": ["Café de especialidad", "Vinos", "Tapas españolas"],
+    "sameAs": [
+      "https://www.instagram.com/trevertecafe/",
+      "https://www.google.com/maps/place/Treverete+Cafe+%26+Vino+gourmet/"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday", "PublicHolidays"],
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- =======================================================================
+       [3] HEADER Y MENÚ DE PESTAÑAS (PÁGINAS SEPARADAS)
+       CÓMO EDITAR: Si agregas una página nueva, añade un enlace <a> dentro de <nav>.
+       ======================================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="treverte - Inicio">
+        <span class="brand-name">treverte</span>
+        <span class="brand-sub">Café &amp; Vino Gourmet · Bogotá</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="carta.html">La Carta</a>
+        <a href="musica.html">Música en vivo</a>
+        <a href="opiniones.html">Opiniones</a>
+        <a href="como-llegar.html">Cómo llegar</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         [4] HERO PRINCIPAL (PORTADA)
+         CÓMO EDITAR: Coloca tu imagen principal como assets/foto1.jpg
+         (antes nafinia-putra-Kwdp-0pok-I-unsplash.jpg).
+         ===================================================================== -->
+    <section class="hero">
+      <!-- TODO: Guardar tu foto de portada en la carpeta assets/ con el nombre foto1.jpg -->
+      <img
+        src="assets/foto1.jpg"
+        alt="Interior cálido de treverte Café y Vino Gourmet en Bogotá"
+        class="hero-bg"
+        width="1600"
+        height="1067"
+        fetchpriority="high"
+        onerror="this.style.display='none'"
+      />
+      <div class="container hero-content">
+        <span class="eyebrow eyebrow--light">Edificio Bacatá · Local 10 · Bogotá</span>
+        <h1>Café honesto de día, salón de vinos los viernes al caer la tarde.</h1>
+        <p>En medio de una torre de oficinas en el centro de Bogotá, treverte es una sala íntima donde el espresso tiene carácter, el latte se sirve en su punto exacto y la conversación se alarga con una copa de vino.</p>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/573002000500?text=Hola%20Treverte%2C%20quisiera%20hacer%20un%20pedido%20o%20reservar%20mesa" target="_blank" rel="noopener" class="btn btn--primary">
+            Escribir por WhatsApp
+          </a>
+          <a href="carta.html" class="btn btn--outline-light">
+            Ver La Carta
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>📍 Calle 19 #5-30 · Edificio Bacatá, Local 10</span>
+          <span>🎶 Música en vivo: Viernes desde 6:30 p. m.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         [5] PROPUESTA DE VALOR (QUÉ ESPERAR ANTES DE ENTRAR)
+         CÓMO EDITAR: Modifica los textos dentro de <h2> y <p> para ajustar
+         la bienvenida del local.
+         ===================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <span class="eyebrow">El espíritu del lugar</span>
+            <h2>Una sala pequeña donde el café manda y la carta se conversa.</h2>
+          </div>
+          <div>
+            <p class="lead" style="margin-bottom: 1rem;">Sabemos que en una torre de oficinas nadie espera encontrar un espresso memorable. Por eso cuidamos cada extracción, la proporción de leche y el tiempo en mesa.</p>
+            <p style="color: var(--color-muted);">En el salón no entregamos carta física al sentarte: preferimos recomendarte según lo que te provoque hoy. Si quieres revisar todo antes de venir o pedir a domicilio, explora nuestra <a href="carta.html" style="color: var(--color-espresso); font-weight: 600; text-decoration: underline;">Carta completa</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         [6] SERVICIOS PRINCIPALES (FOTOS 2, 3 Y 4 A CAMPO COMPLETO)
+         CÓMO EDITAR: Guarda tus tres fotos de servicios en la carpeta assets/
+         como foto2.jpg, foto3.jpg y foto4.jpg. Ocupan todo el contenedor.
+         ===================================================================== -->
+    <section class="section section--alt" id="servicios">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Lo esencial de la casa</span>
+          <h2>Tres razones para cruzar la puerta</h2>
+          <p class="lead">Desde la primera taza de la mañana hasta la copa del viernes por la noche.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- SERVICIO 1 — FOTO 2 -->
+          <article class="service-feature-card">
+            <!-- TODO: Guardar foto 2 (ej. nathan-dumlao-XOhI_kW_TaM-unsplash.jpg) como assets/foto2.jpg -->
+            <img
+              src="assets/foto2.jpg"
+              alt="Latte artesanal con espresso real y leche texturizada en treverte"
+              width="800"
+              height="1000"
+              loading="lazy"
+              onerror="this.style.display='none'"
+            />
+            <div class="service-feature-body">
+              <span class="service-tag">El favorito de la casa</span>
+              <h3>El latte es la razón</h3>
+              <p>Si solo tienes tiempo para una bebida en treverte, es esta. Espresso real, leche bien texturizada y proporción equilibrada, sin atajos.</p>
+            </div>
+          </article>
+
+          <!-- SERVICIO 2 — FOTO 3 -->
+          <article class="service-feature-card">
+            <!-- TODO: Guardar foto 3 en assets/foto3.jpg -->
+            <img
+              src="assets/foto3.jpg"
+              alt="Tabla de fiambres españoles para compartir con vino en treverte"
+              width="800"
+              height="1000"
+              loading="lazy"
+              onerror="this.style.display='none'"
+            />
+            <div class="service-feature-body">
+              <span class="service-tag">Para compartir</span>
+              <h3>La tapa firma</h3>
+              <p>Una tabla de fiambres españoles para dos personas —o tres si comen liviano—. El pedido indicado cuando hay vino sobre la mesa y tiempo para conversar.</p>
+            </div>
+          </article>
+
+          <!-- SERVICIO 3 — FOTO 4 -->
+          <article class="service-feature-card">
+            <!-- TODO: Guardar foto 4 en assets/foto4.jpg -->
+            <img
+              src="assets/foto4.jpg"
+              alt="Noche de música en vivo y vinos los viernes en treverte Bogotá"
+              width="800"
+              height="1000"
+              loading="lazy"
+              onerror="this.style.display='none'"
+            />
+            <div class="service-feature-body">
+              <span class="service-tag">Viernes · 6:30 p. m.</span>
+              <h3>Música en vivo al atardecer</h3>
+              <p>Después del atardecer, treverte se transforma en un pequeño salón de vinos con artistas invitados cada viernes desde las 6:30 p. m.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         [7] GUÍA RÁPIDA DE NAVEGACIÓN POR PESTAÑAS
+         ===================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card">
+            <span class="eyebrow">Antes de visitarnos</span>
+            <h3>¿Primera vez en el Edificio Bacatá?</h3>
+            <p style="color: var(--color-muted); margin-bottom: 1.35rem;">El pin del mapa marca el contorno general de la torre y no damos directamente a una vitrina de calle. Preparamos una guía clara para que entres sin rodeos.</p>
+            <a href="como-llegar.html" class="btn btn--outline">Ver indicaciones paso a paso</a>
+          </div>
+
+          <div class="card">
+            <span class="eyebrow">Sin filtros</span>
+            <h3>Lo que dicen quienes ya vinieron</h3>
+            <p style="color: var(--color-muted); margin-bottom: 1.35rem;">Conoce una mirada honesta sobre nuestros aciertos y particularidades, o lee directamente las reseñas verificadas en Google Maps e Instagram.</p>
+            <a href="opiniones.html" class="btn btn--outline">Explorar opiniones y reseñas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       [FOOTER] PIE DE PÁGINA Y CONFIGURACIÓN CENTRALIZADA DE CONTACTO
+       CÓMO EDITAR: Actualiza aquí dirección, horarios, WhatsApp o Instagram.
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">treverte</div>
+          <p>Café de especialidad y salón de vinos en el corazón del centro de Bogotá. Espresso real, tapas españolas y música en vivo los viernes.</p>
+        </div>
+
+        <div>
+          <div class="footer-title">Secciones</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="carta.html">La Carta</a></li>
+            <li><a href="musica.html">Música en vivo</a></li>
+            <li><a href="opiniones.html">Opiniones</a></li>
+            <li><a href="como-llegar.html">Cómo llegar</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Visítanos</div>
+          <ul class="footer-links">
+            <li>Calle 19 #5-30 · Edificio Bacatá, Local 10</li>
+            <li>Bogotá, Colombia</li>
+            <li>Lun–Vie: 8:00 a. m. – 7:00 p. m.</li>
+            <li>Sáb: 9:00 a. m. – 7:00 p. m.</li>
+            <li>Dom y festivos: 10:00 a. m. – 5:00 p. m.</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Contacto Directo</div>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/573002000500?text=Hola%20Treverte%2C%20quiero%20hacer%20una%20consulta%20o%20pedido" target="_blank" rel="noopener">WhatsApp: +57 300 200 0500</a></li>
+            <li><a href="tel:+573002000500">Tel: 300 200 0500</a></li>
+            <li><a href="mailto:natasofvives@gmail.com">natasofvives@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/trevertecafe/" target="_blank" rel="noopener">Instagram: @trevertecafe</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 treverte · Café &amp; Vino Gourmet. Todos los derechos reservados.</span>
+        <span>Edificio Bacatá, Local 10 · Bogotá</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>
