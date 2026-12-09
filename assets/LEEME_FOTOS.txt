@@ -1,0 +1,12 @@
+CARPETA ASSETS — INSTRUCCIONES PARA INCLUIR TUS FOTOS
+======================================================
+
+Guarda tus fotografías dentro de esta carpeta (`assets/`) con los siguientes nombres exactos:
+
+1. foto1.jpg  -> Portada principal en index.html (tu archivo nafinia-putra-Kwdp-0pok-I-unsplash.jpg)
+2. foto2.jpg  -> Servicio 1: "El latte es la razón" (tu archivo nathan-dumlao-XOhI_kW_TaM-unsplash.jpg)
+3. foto3.jpg  -> Servicio 2: "La tapa firma"
+4. foto4.jpg  -> Servicio 3: "Música en vivo al atardecer"
+
+Nota: Todas las imágenes ya están configuradas en CSS con `object-fit: cover` para ocupar
+visualmente todo el campo sin deformarse, y cuentan con degradados de respaldo mientras las subes.
